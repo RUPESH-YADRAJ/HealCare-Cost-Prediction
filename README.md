@@ -13,10 +13,11 @@ The project is intended for learning and experimentation. Its prediction should 
 # Problem Statement
 
 The goal is to build model for the prediction of annual expenses on healcare using the following feature:
-Age
-BMI
-Smoking Status
-Chronic Condition Status
+
+- Age
+- BMI
+- Smoking Status
+- Chronic Condition Status
 
 AnnualCost is the target variable, while PatientID is excluded because it is an identifier and does not contribute meaningful information to the model.
 
@@ -52,6 +53,7 @@ Jupyter Notebook or JupyterLab or anaconda
 pip
 
 1. Clone the repository
+   `bash git clone https://github.com/RUPESH-YADRAJ/HealCare-Cost-Prediction.git `
 
 2. Create and activate a virtual environment
 
