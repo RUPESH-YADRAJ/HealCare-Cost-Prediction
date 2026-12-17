@@ -53,10 +53,35 @@ Jupyter Notebook or JupyterLab or anaconda
 pip
 
 1. Clone the repository
-   `bash git clone https://github.com/RUPESH-YADRAJ/HealCare-Cost-Prediction.git `
+
+   ```bash
+   git clone https://github.com/RUPESH-YADRAJ/HealCare-Cost-Prediction.git
+   ```
 
 2. Create and activate a virtual environment
 
-3. install dependencies
+### For MacOS
 
-4. Launch Jupyter Notebook
+- python -m venv env_file_name
+- source env_file_name/bin/activate
+
+### For Windows
+
+- python -m venv env_file_name
+- env_file_name\script\activate
+
+3. install dependencies
+   Create a requirements.txt file with:
+   ```bash
+   numpy
+   pandas
+   matplotlib
+   seaborn
+   scikit-learn
+   jupyter
+   ```
+   Then install the packages:
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. Launch Notebook
