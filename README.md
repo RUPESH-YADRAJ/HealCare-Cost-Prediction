@@ -60,15 +60,19 @@ pip
 
 2. Create and activate a virtual environment
 
-### For MacOS
+#### For MacOS
 
-- python -m venv env_file_name
-- source env_file_name/bin/activate
+```bash
+python -m venv env_file_name
+source env_file_name/bin/activate
+```
 
-### For Windows
+#### For Windows
 
-- python -m venv env_file_name
-- env_file_name\script\activate
+```bash
+python -m venv env_file_name
+env_file_name\script\activate
+```
 
 3. install dependencies
    Create a requirements.txt file with:
